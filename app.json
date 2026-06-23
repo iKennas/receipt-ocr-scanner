@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Receipt OCR Scanner",
+    "slug": "receipt-ocr-scanner",
+    "version": "1.0.0",
+    "scheme": "receiptocr",
+    "plugins": ["expo-router", "expo-camera", "expo-image-picker"],
+    "experiments": { "typedRoutes": true }
+  }
+}
